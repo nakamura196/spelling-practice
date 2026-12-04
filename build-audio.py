@@ -25,7 +25,9 @@ VOICE = "af_heart"
 # af_heart: know→now, thump→somp, sail/little の前に雑音。af_bella はこの4語は正しいが in/is/own/width が崩れる）
 # 2026-10-08 追加分: af_heart で saw→Isa, straw→Istra, law→La, highway→Taiwei, scream→A scream。af_bella では正しく聞き取れた
 # he / change / than はどの声でも Here・Chain・Then と聞き取られた（発音記号を直接与えても同じ）。af_heart のまま
-VOICE_FOR = {w: "af_bella" for w in ("know", "thump", "sail", "little", "saw", "straw", "law", "highway", "scream", "sack", "yellow", "round")}
+VOICE_FOR = {w: "af_bella" for w in ("know", "thump", "sail", "little", "saw", "straw", "law", "highway", "scream", "sack", "yellow", "round",
+    # 2026-12-03 追加分（11〜13週）: af_heart で ago→igo, block→black, cook→okay, put→崩れ, sock→isaac など。af_bella では正しく聞き取れた
+    "ago", "block", "choice", "cook", "drought", "ground", "growl", "put", "sent", "sock", "sweat", "up", "sea")}
 SPEED = 0.9
 SLOW_TEMPO = 0.7  # ゆっくり版は Kokoro に遅く読ませると雑音が出るので、ffmpeg で引き延ばす
 SR = 24000
